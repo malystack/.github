@@ -1,0 +1,35 @@
+name: Feature request
+description: Describe a problem or improvement for discussion.
+title: "[Proposal]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Exploratory catalog entries remain TBD. A proposal does not approve implementation or commit delivery. Share only independently publishable information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and audience
+      description: Who encounters this problem, and what outcome would help?
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Proposed direction
+      description: Describe the smallest useful improvement without assuming a technology choice.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and existing solutions
+      description: Include doing nothing or improving an existing tool where relevant.
+    validations:
+      required: false
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Constraints and ownership concerns
+      description: Flag possible employment overlap without sharing confidential details.
+    validations:
+      required: false

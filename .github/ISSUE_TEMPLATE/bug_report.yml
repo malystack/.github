@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible defect in documentation or an existing project.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "For vulnerabilities, follow the repository security policy. Do not include secrets, company data, or internal endpoints."
+  - type: input
+    id: revision
+    attributes:
+      label: Version or revision
+      description: Include the affected version, commit, or document path.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Provide a minimal public example and relevant environment details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include sanitized error messages if useful.
+    validations:
+      required: true

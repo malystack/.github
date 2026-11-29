@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <!-- malystack brand asset. All rights reserved to the extent applicable. See ../BRANDING.md; excluded from CC BY 4.0. -->
+  <title id="title">malystack</title>
+  <desc id="desc">Three stacked geometric layers in black on white.</desc>
+  <rect width="128" height="128" rx="20" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 46 64 26 104 46 64 66Z"/>
+    <path d="m24 64 40 20 40-20"/>
+    <path d="m24 82 40 20 40-20"/>
+  </g>
+</svg>
