@@ -1,5 +1,5 @@
 <p>
-  <img src="https://raw.githubusercontent.com/malystack/.github/main/assets/brand/profile-banner.svg" width="720" alt="malystack — Build better systems. Approved M monogram with a lower stacked chevron.">
+  <img src="../assets/brand/profile-banner.svg" width="720" alt="malystack — Build better systems. Approved M monogram with a lower stacked chevron.">
 </p>
 
 # malystack
