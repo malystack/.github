@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-  <!-- malystack brand asset. All rights reserved to the extent applicable. See ../BRANDING.md; excluded from CC BY 4.0. -->
-  <title id="title">malystack</title>
-  <desc id="desc">Three stacked geometric layers in black on white.</desc>
-  <rect width="128" height="128" rx="20" fill="#fff"/>
-  <g fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M24 46 64 26 104 46 64 66Z"/>
-    <path d="m24 64 40 20 40-20"/>
-    <path d="m24 82 40 20 40-20"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title desc"><title id="title">malystack — M-stack concept</title><desc id="desc">Geometric M above a stacked chevron on a graphite square.</desc><rect width="256" height="256" rx="44" fill="#14171B"/><g fill="none" stroke="#F5F7FA" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter"><path d="M58 142V70l70 44 70-44v72"/><path d="m58 169 70 44 70-44"/></g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">malystack</title>
+  <desc id="desc">Approved M monogram and lower chevron, light variant.</desc>
+  <!-- Brand asset; excluded from CC BY 4.0. See BRANDING.md at repository root. -->
+  <rect width="256" height="256" rx="44" fill="#F5F7FA"/>
+  <g fill="none" stroke="#14171B" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter"><path d="M58 142V70l70 44 70-44v72"/><path d="m58 169 70 44 70-44"/></g>
+</svg>
